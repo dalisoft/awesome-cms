@@ -65,6 +65,7 @@ List of Headless CMS<sup>[1](#status)</sup> (Headless Content Management System)
 | Keystone      | React, Node.js | <https://github.com/keystonejs/keystone>      | <https://keystonejs.com>       | -                                                                       | MIT          |
 | LightCMS      | Go             | <https://github.com/jonradoff/lightcms>       | <https://metavert.io>          | Yes                                                                     | MIT          |
 | Orchard Core  | C#             | <https://github.com/OrchardCMS/OrchardCore>   | <https://docs.orchardcore.net> | -                                                                       | BSD-3-Clause |
+| Pages CMS     | React, Node.js | <https://github.com/hunvreus/pagescms>        | <https://pagescms.org>         | [Yes](https://pagescms.org/docs/mcp/)                                   | MIT          |
 | Payload       | React, GraphQL | <https://github.com/payloadcms/payload>       | <https://payloadcms.com>       | [Yes](https://payloadcms.com/docs/plugins/mcp)                          | MIT          |
 | Piranha       | C#             | <https://github.com/PiranhaCMS/piranha.core>  | <https://piranhacms.org>       | -                                                                       | MIT          |
 | Sanity        | React          | <https://github.com/sanity-io/sanity>         | <https://www.sanity.io>        | [Yes](https://github.com/sanity-io/sanity-mcp-server)                   | MIT          |
